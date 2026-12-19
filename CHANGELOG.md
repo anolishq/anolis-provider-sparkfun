@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-19
+
 ### Fixed
 
 - The workbench can import the provider's config schema. `--config-schema` left out
@@ -88,5 +90,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   WaitReady is not OK or the provider's start failed; before, a failed start
   still printed a ready time and exited 0.
 
-[Unreleased]: https://github.com/anolishq/anolis-provider-sparkfun/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/anolishq/anolis-provider-sparkfun/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/anolishq/anolis-provider-sparkfun/releases/tag/v0.1.1
 [0.1.0]: https://github.com/anolishq/anolis-provider-sparkfun/releases/tag/v0.1.0
