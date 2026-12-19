@@ -6,6 +6,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- The workbench can import the provider's config schema. `--config-schema` left out
+  `provider_version`, which the workbench requires (anolishq/anolis-protocol#119).
+
 ## [0.1.0] - 2026-11-11
 
 ### Added
